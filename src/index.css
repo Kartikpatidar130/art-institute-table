@@ -1,0 +1,22 @@
+.custom-paginator .p-paginator-page:hover {
+    background-color:gray; 
+    color: white;
+}
+
+.custom-paginator .p-paginator-page.p-highlight,
+.custom-paginator .p-paginator-current {
+    background-color: #1976d2; 
+    color: white;
+    font-weight: 700;
+    border: 1px solid #1976d2;
+    box-shadow: 0 4px 10px rgba(25, 118, 210, 0.3);
+}
+
+
+.custom-paginator .p-paginator-rpp-options:focus,
+.custom-paginator .p-paginator-rpp-options:active {
+    background-color: #1976d2;
+    color: white;
+    border-color: #1976d2;
+    box-shadow: 0 0 6px rgba(25, 118, 210, 0.3);
+}
